@@ -5,6 +5,8 @@
 Projeto Final do curso **Martech e IA** (SoulCode) · Atividade Formativa Final: Agente de IA para Marketing
 **Grupo 5:** Carlos Eduardo Caus, Carolina Frozoni, Everton Correia, Roberta Tunes Rocha e William Miyasaka · **Tema 5:** Redação assistida de notas de mercado
 
+🌐 **Site do PautaAI:** https://inner-plum-gnu-97.hostingersite.com/
+
 > Empresa e dados simulados para fins acadêmicos.
 
 ## O problema
@@ -29,7 +31,15 @@ Pipeline de **3 agentes no n8n** (nó AI Agent, com prompt de sistema, memória 
 Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é publicado sem revisão humana.
 
 **Fluxograma editável no Miro:** https://miro.com/app/board/uXjVEFFPkWs=/
+
 ![Fluxograma do PautaAI](docs/canvas/PautaAI_fluxograma.png)
+
+## Canvas
+
+- [Canvas do Problema (PDF)](docs/canvas/PautaAI_Canvas_do_Problema.pdf)
+- [Business Model Canvas (PDF)](docs/canvas/PautaAI_Business_Model_Canvas.pdf)
+
+![Business Model Canvas do PautaAI](docs/canvas/PautaAI_Business_Model_Canvas.png)
 
 ```mermaid
 flowchart LR
