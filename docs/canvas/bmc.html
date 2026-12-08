@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Model Canvas PautaAI</title>
+<meta name="claude:search" content="Business Model Canvas do PautaAI, agente multiagente de IA para redação assistida de notas de mercado. Os nove blocos clássicos (parcerias, atividades, recursos, oferta de valor, relacionamento, canais, segmentos, custos e receitas) preenchidos, mais uma faixa com persona, dor, objetivo e métrica de sucesso. Visual escuro com verde, em grade como o modelo impresso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: entrega acadêmica com cara de produto, igual à landing do Grupo 5
+   IDEA: o modelo impresso do Business Model Canvas, preenchido à mão pela bancada
+   PICTURE: a própria grade de 9 blocos, na mesma geometria do modelo
+   COLOUR and TYPE: quase preto e verde PautaAI; Inter Tight para títulos, Inter no texto
+   LAYOUT: título curto, canvas em tela cheia, faixa do problema embaixo */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f6f3,#070b08);--card:light-dark(#ffffff,#0d140f);--card2:light-dark(#eef4ef,#111b14);
+--line:light-dark(#bcd0c1,#24382a);--ink:light-dark(#0c140e,#eef4ef);--mute:light-dark(#4b5b4f,#9fb0a3);
+--g:light-dark(#11883d,#3ddc74);--gbg:light-dark(#e2f5e8,#0f2a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+.band{padding:clamp(22px,3vw,44px) max(4vw,14px)}
+.wrap{max-width:1400px;margin:0 auto}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:18px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card2);font-size:13px;color:var(--mute)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--g)}
+h1{font-size:clamp(28px,4vw,44px);margin-top:10px}
+.meta{color:var(--mute);font-size:14px;max-width:52ch}
+.bmc{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));grid-template-rows:auto auto auto;border:2px solid var(--ink);background:var(--card)}
+.c{border:1px solid var(--line);padding:14px 14px 12px;position:relative}
+.c h3{font-size:16px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px}
+.c h3 span{color:var(--g);font-size:13px}
+.c ul{margin:0;padding-left:17px}.c li{margin:5px 0}
+.c li b{font-weight:600}
+.pa{grid-column:1/3;grid-row:1/3}
+.at{grid-column:3/5;grid-row:1}.re{grid-column:3/5;grid-row:2}
+.ov{grid-column:5/7;grid-row:1/3;background:var(--gbg)}
+.rl{grid-column:7/9;grid-row:1}.ca{grid-column:7/9;grid-row:2}
+.sc{grid-column:9/11;grid-row:1/3}
+.cu{grid-column:1/6;grid-row:3}.fr{grid-column:6/11;grid-row:3}
+.ov h3{color:var(--g)}
+.ov .one{font:700 17px/1.3 "Inter Tight";margin:0 0 8px}
+.note{font-size:12.5px;color:var(--mute);margin-top:8px}
+.prob{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.prob div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.prob b{display:block;font-family:"Inter Tight";color:var(--g);margin-bottom:4px}
+.foot{color:var(--mute);font-size:13px;margin-top:14px}
+@media(max-width:980px){.bmc{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}
+ .bmc>.c{grid-column:auto;grid-row:auto}.ov,.cu,.fr{grid-column:1/-1!important}.prob{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.bmc{grid-template-columns:1fr}.prob{grid-template-columns:1fr}}
+@media print{body{background:#fff}.band{padding:12px}}
+</style></head>
+<body>
+<main class="band"><div class="wrap">
+ <div class="head">
+  <div><span class="pill"><i></i>Grupo 5 · Tema 5 · Checkpoint 1</span>
+   <h1>Business Model Canvas: PautaAI</h1></div>
+  <p class="meta">Redação assistida de notas de mercado com 3 agentes no n8n, Gemini e RAG do manual de redação. Empresa e dados simulados.</p>
+ </div>
+
+ <section class="bmc" aria-label="Business Model Canvas">
+  <div class="c pa"><h3>Parcerias-chave</h3><ul>
+   <li><b>Google:</b> Gemini (modelo), Sheets (pauta), Gmail (entrada)</li>
+   <li><b>n8n:</b> orquestra os 3 agentes</li>
+   <li><b>Assessorias de imprensa e agências:</b> fonte dos releases</li>
+   <li><b>Editoria do veículo:</b> dona do manual de redação</li>
+   <li><b>Comercial e branded content:</b> regras para separar notícia de patrocinado</li></ul></div>
+
+  <div class="c at"><h3>Atividades-chave</h3><ul>
+   <li>Triar releases (editoria, relevância, publicidade disfarçada)</li>
+   <li>Redigir nota curta e post social</li>
+   <li>Auditar cada fato contra o release e o estilo contra o manual (RAG)</li>
+   <li>Registrar na pauta com "aguardando editor"</li>
+   <li>Testar e ajustar prompts</li></ul></div>
+
+  <div class="c re"><h3>Recursos-chave</h3><ul>
+   <li>Agentes Triador, Redator e Revisor no n8n</li>
+   <li>Vector Store com o manual de redação</li>
+   <li>30 releases fictícios e notas de exemplo</li>
+   <li>Planilha de pauta no Google Sheets</li>
+   <li>Editor humano que aprova</li></ul></div>
+
+  <div class="c ov"><h3>Oferta de valor</h3>
+   <p class="one">Release vira rascunho de nota e post no padrão do veículo, com cada fato rastreado até a frase de origem.</p>
+   <ul>
+   <li>Repórter ganha tempo para apuração</li>
+   <li>Zero fato inventado: o que não está no release vira "a apurar"</li>
+   <li>100% da publicidade disfarçada sinalizada na triagem</li>
+   <li>Estilo uniforme, guiado pelo manual</li>
+   <li>O editor sempre decide antes de publicar</li></ul></div>
+
+  <div class="c rl"><h3>Relacionamento</h3><ul>
+   <li>Ferramenta interna de bancada, sem publicar sozinha</li>
+   <li>Editor aprova, ajusta ou descarta na planilha</li>
+   <li>Ajustes do editor melhoram manual e prompts</li></ul></div>
+
+  <div class="c ca"><h3>Canais</h3><ul>
+   <li><b>Entrada:</b> Gmail ou formulário</li>
+   <li><b>Trabalho:</b> planilha de pauta</li>
+   <li><b>Saída, após o editor:</b> site, newsletter e redes do veículo</li></ul></div>
+
+  <div class="c sc"><h3>Segmentos de clientes</h3><ul>
+   <li><b>Repórter de mercado:</b> recebe dezenas de releases por dia</li>
+   <li><b>Editor de plantão:</b> aprova e responde pela precisão</li>
+   <li><b>Veículos especializados</b> em comunicação, mídia e publicidade</li>
+   <li><b>Leitores</b> do site e da newsletter (beneficiados indiretamente)</li></ul></div>
+
+  <div class="c cu"><h3>Estrutura de custos</h3><ul>
+   <li>Uso da API do Gemini por release processado</li>
+   <li>Hospedagem do n8n (no MVP, plano gratuito ou de teste)</li>
+   <li>Horas da equipe para manter manual, prompts e testes</li>
+   <li>Tempo do editor na revisão final</li></ul></div>
+
+  <div class="c fr"><h3>Fontes de receita</h3><ul>
+   <li><b>Indireta:</b> mais notas por dia com a mesma equipe gera mais audiência para site e newsletter, que vendem mídia</li>
+   <li><b>Credibilidade:</b> separar notícia de patrocinado protege a venda de conteúdo patrocinado</li>
+   <li><b>Versão 2 (hipótese):</b> oferecer o PautaAI como serviço para outras redações</li></ul></div>
+ </section>
+
+ <div class="prob" aria-label="Canvas do problema">
+  <div><b>Persona</b>Repórter que recebe os releases e editor que aprova.</div>
+  <div><b>Dor</b>Reescrever release no padrão do veículo toma o tempo da apuração, com risco de publicidade disfarçada e fato sem fonte.</div>
+  <div><b>Objetivo</b>Rascunho de nota e post por release relevante, no estilo do manual e sem informação fora da fonte.</div>
+  <div><b>Métrica de sucesso</b>0 fatos ausentes no release · 8 em 10 notas aprovadas com ajustes mínimos · 100% dos publicitários sinalizados.</div>
+ </div>
+ <p class="foot">Grupo 5: Carlos, Carol, Everton, Roberta e William · Projeto Final, Agente de IA para Marketing · cenário simulado para fins acadêmicos.</p>
+</div></main>
+</body>
+</html>
