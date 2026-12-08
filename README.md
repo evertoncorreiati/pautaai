@@ -36,22 +36,9 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 ## Canvas
 
-![Business Model Canvas do PautaAI](docs/canvas/PautaAI_Business_Model_Canvas.png)
+- [Business Model Canvas (PDF)](docs/canvas/PautaAI_Business_Model_Canvas.pdf)
 
-```mermaid
-flowchart LR
-    A["Release<br/>Gmail ou Formulário"] --> B["Agente 1: Triador<br/>editoria, relevância, notícia ou publicidade"]
-    B -->|notícia| C["Agente 2: Redator<br/>nota curta + post social com fontes F1..Fn"]
-    B -->|publicidade disfarçada| P["Sinalizada como publicidade<br/>sai do fluxo com alerta"]
-    C --> D["Agente 3: Revisor<br/>confere fatos e estilo"]
-    D <-->|consulta| V[("Vector Store - RAG<br/>manual de redação")]
-    D --> S[("Google Sheets<br/>planilha de pauta<br/>status: aguardando editor")]
-    P --> S
-    S --> E{"Editor<br/>revisão humana"}
-    E -->|aprova| F["Publicação<br/>site, newsletter e redes"]
-    E -->|ajusta ou apura| C
-    E -->|descarta| X["Arquivado"]
-```
+![Business Model Canvas do PautaAI](docs/canvas/PautaAI_Business_Model_Canvas.png)
 
 ## Stack
 
