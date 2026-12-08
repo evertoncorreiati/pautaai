@@ -1,0 +1,6 @@
+.env
+*.env
+credentials*.json
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
