@@ -48,6 +48,29 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 - **Google Sheets** como planilha de pauta (fonte de dados lida e gravada pelos agentes)
 - **Google Colab** para testes e avaliação das métricas
 
+## Ferramentas previstas
+
+| Ferramenta | Aplicação |
+|---|---|
+| **n8n Desktop/local** | Automação e orquestração dos workflows |
+| **Google Gemini** | Modelo de IA para os três agentes |
+| **n8n Form Trigger** | Recebimento de press releases |
+| **AI Agent (n8n)** | Execução dos agentes especializados |
+| **RAG / Vector Store** | Recuperação das regras do manual editorial |
+| **Google Sheets** | Gestão da pauta e acompanhamento editorial |
+| **Google Colab** | Testes e avaliação das métricas |
+| **GitHub** | Versionamento e documentação do TCC |
+
+## Skills dos agentes
+
+Neste projeto, *Skills* são as competências e capacidades operacionais de cada agente.
+
+| Agente | Skills |
+|---|---|
+| **Triador** | Classificação de editoria, análise de relevância, identificação de conteúdo promocional e encaminhamento editorial |
+| **Redator** | Síntese de releases, escrita de notas, produção de posts sociais, adaptação ao manual e preservação dos fatos |
+| **Revisor** | Verificação factual, rastreamento de evidências, consulta RAG, revisão de estilo e identificação de pontos a apurar |
+
 ## Limites e LGPD
 
 - Nunca inventa número, data, cargo ou valor. O que não está na fonte vira "a apurar".
@@ -69,7 +92,7 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 
 - [x] Tema escolhido (Tema 5)
 - [x] Canvas do problema: persona, dor, objetivo e métrica de sucesso
-- [x] Checkpoint 1: fluxograma da arquitetura e lista de ferramentas
+- [x] Checkpoint 1: fluxograma da arquitetura, lista de ferramentas e Skills dos agentes
 - [ ] Workflows do n8n exportados
 - [ ] Manual de redação e 30 releases fictícios
 - [ ] Notebook de testes no Colab
