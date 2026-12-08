@@ -28,6 +28,7 @@ Pipeline de **3 agentes no n8n** (nó AI Agent, com prompt de sistema, memória 
 
 Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é publicado sem revisão humana.
 
+**Fluxograma editável no Miro:** https://miro.com/app/board/uXjVEFFPkWs=/
 ![Fluxograma do PautaAI](docs/canvas/PautaAI_fluxograma.png)
 
 ```mermaid
