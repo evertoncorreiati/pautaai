@@ -38,6 +38,8 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 - [Canvas do Problema (PDF)](docs/canvas/PautaAI_Canvas_do_Problema.pdf)
 
+<img width="2808" height="1985" alt="PautaAI_Canvas_do_Problema" src="https://github.com/user-attachments/assets/56a37717-94bc-47b9-97f6-f44d46d564cd" />
+
 
 ## Stack
 
