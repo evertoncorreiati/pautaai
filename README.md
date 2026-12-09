@@ -38,7 +38,7 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 - [Canvas do Problema (PDF)](docs/canvas/PautaAI_Canvas_do_Problema.pdf)
 
-  [Canvas do Problema do PautaAI](docs/canvas/PautaAI_Canvas_do_Problema.png)
+[Canvas do Problema do PautaAI](docs/canvas/PautaAI_Canvas_do_Problema.png)
 
 ## Stack
 
