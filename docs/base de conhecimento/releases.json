@@ -1,0 +1,302 @@
+[
+  {
+    "release_id": "REL-0001",
+    "titulo_original": "Horizonte Comunicação conquista conta da VivaBem",
+    "empresa": "Horizonte Comunicação",
+    "editoria_esperada": "AGENCIAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Horizonte Comunicação conquista conta da VivaBem\nORGANIZAÇÃO: Horizonte Comunicação\n\nA Horizonte Comunicação informou que assumiu o planejamento de comunicação digital da marca fictícia VivaBem. O trabalho começa em fevereiro de 2027 e inclui campanhas em redes sociais. A marca não divulgou o valor do contrato.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0002",
+    "titulo_original": "Ponte Criativa abre operação em Campinas",
+    "empresa": "Ponte Criativa",
+    "editoria_esperada": "AGENCIAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Ponte Criativa abre operação em Campinas\nORGANIZAÇÃO: Ponte Criativa\n\nA agência fictícia Ponte Criativa anunciou a abertura de um escritório em Campinas, no interior paulista. A unidade terá inicialmente oito profissionais e será coordenada por Marina Lessa. A operação está prevista para março de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0003",
+    "titulo_original": "Vértice Lab cria núcleo de conteúdo para marcas",
+    "empresa": "Vértice Lab",
+    "editoria_esperada": "AGENCIAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Vértice Lab cria núcleo de conteúdo para marcas\nORGANIZAÇÃO: Vértice Lab\n\nA Vértice Lab anunciou um núcleo dedicado a conteúdo de marca. Segundo o comunicado, a estrutura começa com seis profissionais e atenderá clientes já presentes na carteira da agência.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0004",
+    "titulo_original": "Brisa Comunicação assume comunicação da Serra Azul",
+    "empresa": "Brisa Comunicação",
+    "editoria_esperada": "AGENCIAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Brisa Comunicação assume comunicação da Serra Azul\nORGANIZAÇÃO: Brisa Comunicação\n\nA agência Brisa Comunicação informou ter sido escolhida pela marca fictícia Serra Azul para desenvolver ações de comunicação institucional. O contrato tem início em janeiro de 2027; os valores não foram informados.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0005",
+    "titulo_original": "Nexo 21 reorganiza área de estratégia",
+    "empresa": "Nexo 21",
+    "editoria_esperada": "AGENCIAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Nexo 21 reorganiza área de estratégia\nORGANIZAÇÃO: Nexo 21\n\nA Nexo 21 comunicou a criação de duas equipes de estratégia, uma dedicada a dados e outra a planejamento de marca. A mudança será implementada ao longo do primeiro trimestre de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0006",
+    "titulo_original": "Lume Alimentos lança campanha de verão",
+    "empresa": "Lume Alimentos",
+    "editoria_esperada": "CAMPANHAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Lume Alimentos lança campanha de verão\nORGANIZAÇÃO: Lume Alimentos\n\nA Lume Alimentos anunciou uma campanha de verão criada pela agência fictícia Norte Studio. As peças serão veiculadas em mídia digital e rádio a partir de 10 de janeiro de 2027. O release não informa investimento.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0007",
+    "titulo_original": "Ciclo Urbano apresenta campanha sobre mobilidade",
+    "empresa": "Ciclo Urbano",
+    "editoria_esperada": "CAMPANHAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Ciclo Urbano apresenta campanha sobre mobilidade\nORGANIZAÇÃO: Ciclo Urbano\n\nA marca fictícia Ciclo Urbano lançou uma campanha institucional sobre deslocamentos nas cidades. A produção inclui três filmes curtos e peças digitais, segundo o comunicado da empresa.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0008",
+    "titulo_original": "Flor do Vale estreia campanha para linha de chás",
+    "empresa": "Flor do Vale",
+    "editoria_esperada": "CAMPANHAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Flor do Vale estreia campanha para linha de chás\nORGANIZAÇÃO: Flor do Vale\n\nA Flor do Vale informou o lançamento de uma campanha para sua linha de chás. A ação utiliza vídeos de 15 segundos e peças para redes sociais. A criação é da agência Aurora Sete.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0009",
+    "titulo_original": "Nuvem Casa divulga campanha de fim de ano",
+    "empresa": "Nuvem Casa",
+    "editoria_esperada": "CAMPANHAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Nuvem Casa divulga campanha de fim de ano\nORGANIZAÇÃO: Nuvem Casa\n\nA Nuvem Casa apresentou uma campanha de fim de ano produzida pela agência Ponto Norte. Segundo a marca, a veiculação ocorrerá em plataformas digitais durante dezembro de 2026.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0010",
+    "titulo_original": "Rota Verde lança série de vídeos educativos",
+    "empresa": "Rota Verde",
+    "editoria_esperada": "CAMPANHAS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Rota Verde lança série de vídeos educativos\nORGANIZAÇÃO: Rota Verde\n\nA Rota Verde anunciou uma série de cinco vídeos sobre descarte de embalagens. O material será publicado nos canais digitais da empresa ao longo de fevereiro de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0011",
+    "titulo_original": "Tela Urbana instala novos painéis digitais",
+    "empresa": "Tela Urbana",
+    "editoria_esperada": "MIDIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Tela Urbana instala novos painéis digitais\nORGANIZAÇÃO: Tela Urbana\n\nA empresa fictícia Tela Urbana informou a instalação de 12 painéis digitais em centros comerciais de Curitiba. A operação dos equipamentos está prevista para começar em março de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0012",
+    "titulo_original": "Áudio Ponto cria formato de patrocínio em podcasts",
+    "empresa": "Áudio Ponto",
+    "editoria_esperada": "MIDIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Áudio Ponto cria formato de patrocínio em podcasts\nORGANIZAÇÃO: Áudio Ponto\n\nA plataforma Áudio Ponto anunciou um formato de patrocínio para séries de podcasts. Segundo o comunicado, o formato inclui menção de abertura e inserção no encerramento dos episódios.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0013",
+    "titulo_original": "Cidade em Foco amplia newsletter de negócios",
+    "empresa": "Cidade em Foco",
+    "editoria_esperada": "MIDIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Cidade em Foco amplia newsletter de negócios\nORGANIZAÇÃO: Cidade em Foco\n\nO veículo fictício Cidade em Foco anunciou uma edição semanal adicional de sua newsletter de negócios. A nova edição será enviada às quartas-feiras a partir de janeiro de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0014",
+    "titulo_original": "Vitrine DOOH apresenta circuito em terminais",
+    "empresa": "Vitrine DOOH",
+    "editoria_esperada": "MIDIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Vitrine DOOH apresenta circuito em terminais\nORGANIZAÇÃO: Vitrine DOOH\n\nA Vitrine DOOH anunciou um circuito de 20 telas digitais em terminais rodoviários de Belo Horizonte. A empresa informou que o circuito começa a operar em abril de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0015",
+    "titulo_original": "Canal Prisma estreia programa sobre economia criativa",
+    "empresa": "Canal Prisma",
+    "editoria_esperada": "MIDIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Canal Prisma estreia programa sobre economia criativa\nORGANIZAÇÃO: Canal Prisma\n\nO Canal Prisma anunciou a estreia de um programa quinzenal sobre economia criativa. O primeiro episódio está previsto para 18 de fevereiro de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0016",
+    "titulo_original": "Dados Clara lança painel de métricas de campanha",
+    "empresa": "Dados Clara",
+    "editoria_esperada": "TECNOLOGIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Dados Clara lança painel de métricas de campanha\nORGANIZAÇÃO: Dados Clara\n\nA empresa fictícia Dados Clara apresentou um painel para reunir métricas de campanhas digitais. O comunicado informa integração inicial com duas plataformas de anúncios, sem divulgar os nomes.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0017",
+    "titulo_original": "AdLógica testa ferramenta de organização de briefings",
+    "empresa": "AdLógica",
+    "editoria_esperada": "TECNOLOGIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: AdLógica testa ferramenta de organização de briefings\nORGANIZAÇÃO: AdLógica\n\nA AdLógica informou o início de um projeto-piloto para organizar briefings de campanhas. Segundo a empresa, o teste envolverá quatro agências parceiras durante oito semanas.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0018",
+    "titulo_original": "Sinal Martech adiciona recurso de relatórios",
+    "empresa": "Sinal Martech",
+    "editoria_esperada": "TECNOLOGIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Sinal Martech adiciona recurso de relatórios\nORGANIZAÇÃO: Sinal Martech\n\nA Sinal Martech anunciou um recurso para exportar relatórios de desempenho em CSV. A funcionalidade estará disponível aos clientes da plataforma a partir de março de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0019",
+    "titulo_original": "Pixel Rumo apresenta solução de catalogação criativa",
+    "empresa": "Pixel Rumo",
+    "editoria_esperada": "TECNOLOGIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Pixel Rumo apresenta solução de catalogação criativa\nORGANIZAÇÃO: Pixel Rumo\n\nA Pixel Rumo apresentou uma ferramenta para catalogar peças publicitárias por campanha e formato. A versão inicial aceita imagens e arquivos de texto, segundo o release.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0020",
+    "titulo_original": "Métrica Viva abre programa de testes com agências",
+    "empresa": "Métrica Viva",
+    "editoria_esperada": "TECNOLOGIA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Métrica Viva abre programa de testes com agências\nORGANIZAÇÃO: Métrica Viva\n\nA Métrica Viva anunciou inscrições para um programa de testes de sua plataforma de análise de campanhas. O programa terá duração de 60 dias e aceitará até dez agências.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0021",
+    "titulo_original": "Estúdio Maré contrata diretora de criação",
+    "empresa": "Estúdio Maré",
+    "editoria_esperada": "CARREIRA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Estúdio Maré contrata diretora de criação\nORGANIZAÇÃO: Estúdio Maré\n\nO Estúdio Maré anunciou a contratação de Paula Meireles como diretora de criação. Segundo a empresa, ela será responsável pelas equipes de conteúdo e design a partir de janeiro de 2027.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0022",
+    "titulo_original": "Agência Prisma Sul promove gerente de mídia",
+    "empresa": "Agência Prisma Sul",
+    "editoria_esperada": "CARREIRA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Agência Prisma Sul promove gerente de mídia\nORGANIZAÇÃO: Agência Prisma Sul\n\nA agência Prisma Sul comunicou a promoção de Rafael Monteiro ao cargo de gerente de mídia. Ele atuava como coordenador de mídia desde 2024, segundo o release.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0023",
+    "titulo_original": "Coletivo Farol nomeia líder de planejamento",
+    "empresa": "Coletivo Farol",
+    "editoria_esperada": "CARREIRA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Coletivo Farol nomeia líder de planejamento\nORGANIZAÇÃO: Coletivo Farol\n\nO Coletivo Farol informou que Beatriz Nunes assumirá a liderança de planejamento estratégico em fevereiro de 2027. A profissional coordenará uma equipe de cinco pessoas.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0024",
+    "titulo_original": "Mídia Horizonte anuncia nova diretora comercial",
+    "empresa": "Mídia Horizonte",
+    "editoria_esperada": "CARREIRA",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Mídia Horizonte anuncia nova diretora comercial\nORGANIZAÇÃO: Mídia Horizonte\n\nA Mídia Horizonte anunciou Camila Rocha como diretora comercial. O comunicado informa que ela ficará responsável pelo relacionamento com anunciantes na região Sudeste.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0025",
+    "titulo_original": "Fórum Conexões confirma edição em Recife",
+    "empresa": "Fórum Conexões",
+    "editoria_esperada": "EVENTOS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Fórum Conexões confirma edição em Recife\nORGANIZAÇÃO: Fórum Conexões\n\nO evento fictício Fórum Conexões anunciou uma edição em Recife para 22 de maio de 2027. A programação terá painéis sobre mídia digital e criatividade, segundo a organização.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0026",
+    "titulo_original": "Prêmio Ideia Clara abre inscrições para premiação",
+    "empresa": "Prêmio Ideia Clara",
+    "editoria_esperada": "EVENTOS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Prêmio Ideia Clara abre inscrições para premiação\nORGANIZAÇÃO: Prêmio Ideia Clara\n\nO Prêmio Ideia Clara abriu inscrições para sua edição fictícia de 2027. O prazo informado pela organização termina em 30 de abril e contempla três categorias: campanhas, mídia e inovação.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0027",
+    "titulo_original": "Encontro Marcas em Movimento divulga programação",
+    "empresa": "Encontro Marcas em Movimento",
+    "editoria_esperada": "EVENTOS",
+    "classificacao_esperada": "JORNALISTICO",
+    "texto_release": "TÍTULO: Encontro Marcas em Movimento divulga programação\nORGANIZAÇÃO: Encontro Marcas em Movimento\n\nO Encontro Marcas em Movimento divulgou uma programação de seis palestras sobre comunicação e negócios. O evento está previsto para 14 de março de 2027, em Porto Alegre.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0028",
+    "titulo_original": "OfertaMax anuncia promoção imperdível",
+    "empresa": "OfertaMax",
+    "editoria_esperada": "OUTROS",
+    "classificacao_esperada": "PUBLICITARIO",
+    "texto_release": "TÍTULO: OfertaMax anuncia promoção imperdível\nORGANIZAÇÃO: OfertaMax\n\nA empresa fictícia OfertaMax oferece 50% de desconto em pacotes de divulgação até domingo. Compre agora, garanta sua vaga e aproveite a melhor oportunidade do mercado. Não há anúncio de fato corporativo além da oferta.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0029",
+    "titulo_original": "TurboAds promete resultados garantidos",
+    "empresa": "TurboAds",
+    "editoria_esperada": "OUTROS",
+    "classificacao_esperada": "PUBLICITARIO",
+    "texto_release": "TÍTULO: TurboAds promete resultados garantidos\nORGANIZAÇÃO: TurboAds\n\nA TurboAds convida empresas a contratar seu plano premium com resultados garantidos. A mensagem solicita cadastro imediato e apresenta preços promocionais, sem informar lançamento ou acontecimento de interesse jornalístico.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  },
+  {
+    "release_id": "REL-0030",
+    "titulo_original": "Marca Delta anuncia parceria sem detalhes",
+    "empresa": "Marca Delta",
+    "editoria_esperada": "OUTROS",
+    "classificacao_esperada": "INDETERMINADO",
+    "texto_release": "TÍTULO: Marca Delta anuncia parceria sem detalhes\nORGANIZAÇÃO: Marca Delta\n\nA Marca Delta afirma ter firmado uma parceria estratégica, mas não identifica a organização parceira, a data, o escopo ou qualquer iniciativa concreta. O comunicado apenas descreve a intenção de crescer no setor.\n\nMaterial inteiramente fictício, criado para testes acadêmicos do NewsFlow AI.",
+    "fonte": "SIMULADO_TCC",
+    "status": "RECEBIDO"
+  }
+]

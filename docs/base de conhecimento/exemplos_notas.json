@@ -1,0 +1,82 @@
+[
+  {
+    "exemplo_id": "NOTA-001",
+    "release_id": "REL-0001",
+    "titulo": "Horizonte Comunicação conquista conta da VivaBem",
+    "nota": "A Horizonte Comunicação informou que assumiu o planejamento de comunicação digital da marca fictícia VivaBem. O trabalho começa em fevereiro de 2027 e inclui campanhas em redes sociais. A marca não divulgou o valor do contrato.",
+    "post_social": "A Horizonte Comunicação informou que assumiu o planejamento de comunicação digital da marca fictícia VivaBem.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-002",
+    "release_id": "REL-0002",
+    "titulo": "Ponte Criativa abre operação em Campinas",
+    "nota": "A agência fictícia Ponte Criativa anunciou a abertura de um escritório em Campinas, no interior paulista. A unidade terá inicialmente oito profissionais e será coordenada por Marina Lessa. A operação está prevista para março de 2027.",
+    "post_social": "A agência fictícia Ponte Criativa anunciou a abertura de um escritório em Campinas, no interior paulista.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-003",
+    "release_id": "REL-0003",
+    "titulo": "Vértice Lab cria núcleo de conteúdo para marcas",
+    "nota": "A Vértice Lab anunciou um núcleo dedicado a conteúdo de marca. Segundo o comunicado, a estrutura começa com seis profissionais e atenderá clientes já presentes na carteira da agência.",
+    "post_social": "A Vértice Lab anunciou um núcleo dedicado a conteúdo de marca.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-004",
+    "release_id": "REL-0004",
+    "titulo": "Brisa Comunicação assume comunicação da Serra Azul",
+    "nota": "A agência Brisa Comunicação informou ter sido escolhida pela marca fictícia Serra Azul para desenvolver ações de comunicação institucional. O contrato tem início em janeiro de 2027; os valores não foram informados.",
+    "post_social": "A agência Brisa Comunicação informou ter sido escolhida pela marca fictícia Serra Azul para desenvolver ações de comunicação institucional.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-005",
+    "release_id": "REL-0005",
+    "titulo": "Nexo 21 reorganiza área de estratégia",
+    "nota": "A Nexo 21 comunicou a criação de duas equipes de estratégia, uma dedicada a dados e outra a planejamento de marca. A mudança será implementada ao longo do primeiro trimestre de 2027.",
+    "post_social": "A Nexo 21 comunicou a criação de duas equipes de estratégia, uma dedicada a dados e outra a planejamento de marca.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-006",
+    "release_id": "REL-0006",
+    "titulo": "Lume Alimentos lança campanha de verão",
+    "nota": "A Lume Alimentos anunciou uma campanha de verão criada pela agência fictícia Norte Studio. As peças serão veiculadas em mídia digital e rádio a partir de 10 de janeiro de 2027. O release não informa investimento.",
+    "post_social": "A Lume Alimentos anunciou uma campanha de verão criada pela agência fictícia Norte Studio.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-007",
+    "release_id": "REL-0007",
+    "titulo": "Ciclo Urbano apresenta campanha sobre mobilidade",
+    "nota": "A marca fictícia Ciclo Urbano lançou uma campanha institucional sobre deslocamentos nas cidades. A produção inclui três filmes curtos e peças digitais, segundo o comunicado da empresa.",
+    "post_social": "A marca fictícia Ciclo Urbano lançou uma campanha institucional sobre deslocamentos nas cidades.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-008",
+    "release_id": "REL-0008",
+    "titulo": "Flor do Vale estreia campanha para linha de chás",
+    "nota": "A Flor do Vale informou o lançamento de uma campanha para sua linha de chás. A ação utiliza vídeos de 15 segundos e peças para redes sociais. A criação é da agência Aurora Sete.",
+    "post_social": "A Flor do Vale informou o lançamento de uma campanha para sua linha de chás.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-009",
+    "release_id": "REL-0009",
+    "titulo": "Nuvem Casa divulga campanha de fim de ano",
+    "nota": "A Nuvem Casa apresentou uma campanha de fim de ano produzida pela agência Ponto Norte. Segundo a marca, a veiculação ocorrerá em plataformas digitais durante dezembro de 2026.",
+    "post_social": "A Nuvem Casa apresentou uma campanha de fim de ano produzida pela agência Ponto Norte.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  },
+  {
+    "exemplo_id": "NOTA-010",
+    "release_id": "REL-0010",
+    "titulo": "Rota Verde lança série de vídeos educativos",
+    "nota": "A Rota Verde anunciou uma série de cinco vídeos sobre descarte de embalagens. O material será publicado nos canais digitais da empresa ao longo de fevereiro de 2027.",
+    "post_social": "A Rota Verde anunciou uma série de cinco vídeos sobre descarte de embalagens.",
+    "status": "EXEMPLO_FICTICIO_NAO_PUBLICADO"
+  }
+]
