@@ -93,6 +93,7 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 - [x] Tema escolhido (Tema 5)
 - [x] Canvas do problema: persona, dor, objetivo e métrica de sucesso
 - [x] Checkpoint 1: fluxograma da arquitetura, lista de ferramentas e Skills dos agentes
+- [x] Prompts de sistema dos 3 agentes (pasta prompts)
 - [ ] Workflows do n8n exportados
 - [ ] Manual de redação e 30 releases fictícios
 - [ ] Notebook de testes no Colab
