@@ -91,13 +91,15 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 ## Entregas
 
 - [x] Tema escolhido (Tema 5)
-- [x] Canvas do problema: persona, dor, objetivo e métrica de sucesso
-- [x] Checkpoint 1: fluxograma da arquitetura, lista de ferramentas e Skills dos agentes
-- [x] Prompts de sistema dos 3 agentes (pasta prompts)
-- [ ] Workflows do n8n exportados
-- [ ] Manual de redação e 30 releases fictícios
-- [ ] Notebook de testes no Colab
-- [ ] Apresentação final (prazo: 04/12 a 15/12/2026)
+- [x] Canvas do problema: persona, dor, objetivo e métrica de sucesso (07/12)
+- [x] Fluxograma da arquitetura, lista de ferramentas e Skills dos agentes (07/12)
+- [ ] Prompt de sistema dos 3 agentes (09/12)
+- [ ] MVP ponta a ponta: workflow do n8n, manual de redação e releases fictícios (09/12)
+- [ ] Tabela de testes no Colab (10/12)
+- [ ] Versão final congelada (11/12)
+- [ ] Documento do projeto e slides (14/12)
+- [ ] Demo gravada (14/12)
+- [ ] Apresentação final (16/12)
 
 ## Equipe
 
