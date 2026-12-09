@@ -38,7 +38,7 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 - [Business Model Canvas (PDF)](docs/canvas/PautaAI_Business_Model_Canvas.pdf)
 
-![Business Model Canvas do PautaAI](docs/canvas/PautaAI_Business_Model_Canvas.png)
+- [Canvas do Problema (PDF)](docs/canvas/PautaAI_Canvas_do_Problema.pdf)
 
 ## Stack
 
