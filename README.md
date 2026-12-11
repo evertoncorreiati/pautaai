@@ -5,9 +5,9 @@
 Projeto Final do curso **Martech e IA** (SoulCode) · Atividade Formativa Final: Agente de IA para Marketing
 **Grupo 5:** Carlos Eduardo Caus, Carolina Frozoni, Everton Correia, Roberta Tunes Rocha e William Miyasaka · **Tema 5:** Redação assistida de notas de mercado
 
-🌐 **Site do PautaAI:** https://inner-plum-gnu-97.hostingersite.com/
 
-🎞️ **Slides da apresentação:** https://inner-plum-gnu-97.hostingersite.com/
+
+
 
 > Empresa e dados simulados para fins acadêmicos.
 
