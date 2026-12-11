@@ -7,6 +7,8 @@ Projeto Final do curso **Martech e IA** (SoulCode) · Atividade Formativa Final:
 
 🌐 **Site do PautaAI:** https://inner-plum-gnu-97.hostingersite.com/
 
+🎞️ **Slides da apresentação:** https://link-dos-seus-slides
+
 > Empresa e dados simulados para fins acadêmicos.
 
 ## O problema
