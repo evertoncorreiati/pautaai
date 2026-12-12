@@ -114,3 +114,16 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 - Everton Correia
 - Roberta Tunes Rocha
 - William Miyasaka
+
+## 👥 Equipe - Grupo 5
+
+| Nome | GitHub | LinkedIn |
+|------|--------|----------|
+| Carlos Eduardo Caus | [GitHub](https://github.com/USUARIO) | [LinkedIn](https://www.linkedin.com/in/USUARIO) |
+| Carolina Frozoni | [GitHub](https://github.com/USUARIO) | [LinkedIn](https://www.linkedin.com/in/USUARIO) |
+| Everton Correia | [GitHub](https://github.com/evertoncorreiati) | [LinkedIn](https://www.linkedin.com/in/everton-correia) |
+| Roberta Tunes Rocha | [GitHub](https://github.com/USUARIO) | [LinkedIn](https://www.linkedin.com/in/USUARIO) |
+
+---
+
+Projeto Final desenvolvido no Bootcamp Martech & IA | NEOOH (SoulCode Academy), dezembro de 2026.
