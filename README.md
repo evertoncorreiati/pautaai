@@ -36,6 +36,12 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 ![Fluxograma do PautaAI](docs/canvas/PautaAI_fluxograma.png)
 
+**Workflow implementado no n8n** (clique na imagem para ampliar)
+
+<a href="docs/canvas/fluxo-n8n.png">
+  <img src="docs/canvas/fluxo-n8n.png" width="100%" alt="Workflow do PautaAI no n8n">
+</a>
+
 ## Canvas
 
 - [Canvas do Problema (PDF)](docs/canvas/PautaAI_Canvas_do_Problema.pdf)
