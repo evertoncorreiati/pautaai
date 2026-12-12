@@ -114,7 +114,7 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
   <tr>
     <td align="center" width="25%">
       <img src="https://github.com/carloseduardocaus.png" width="100"><br>
-      <b>Carlos Eduardo Caus</b><br>
+      <b>Carlos Eduardo</b><br>
       <a href="https://github.com/carloseduardocaus">GitHub</a> | <a href="https://www.linkedin.com/in/carloseduardocaus/">LinkedIn</a>
     </td>
     <td align="center" width="25%">
@@ -129,7 +129,7 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
     </td>
     <td align="center" width="25%">
       <img src="https://github.com/betatunes2610.png" width="100"><br>
-      <b>Roberta Tunes Rocha</b><br>
+      <b>Roberta Tunes</b><br>
       <a href="https://github.com/betatunes2610">GitHub</a> | <a href="https://www.linkedin.com/in/roberta-tunes-rocha/">LinkedIn</a>
     </td>
   </tr>
