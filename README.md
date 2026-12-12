@@ -52,7 +52,7 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 ## Documento do Projeto
 
-- [Relatório de Desenvolvimento do PautaAI (PDF)](docs/documento_do_projeto/Pauta_AI_Documento_do_Projeto.pdf)
+- [Relatório de Desenvolvimento do PautaAI (PDF)](docs/documento_do_projeto/Pauta_AI_Documento_do_Projeto.pdf): problema e objetivos, planejamento, desenvolvimento do workflow, testes, métricas e segurança editorial.
 
 ## Stack
 
