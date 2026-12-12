@@ -42,6 +42,10 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 <img width="2808" height="1985" alt="PautaAI_Canvas_do_Problema" src="https://github.com/user-attachments/assets/56a37717-94bc-47b9-97f6-f44d46d564cd" />
 
+## Documento do Projeto
+
+- [Documento do Projeto (PDF)](docs/Pauta_AI_Documento_do_Projeto_Grupo5.pdf)
+
 
 ## Stack
 
