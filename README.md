@@ -112,25 +112,29 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 
 <table>
   <tr>
-    <td align="center">
+    <td align="center" width="25%">
       <img src="https://github.com/carloseduardocaus.png" width="100"><br>
       <b>Carlos Eduardo Caus</b><br>
       <a href="https://github.com/carloseduardocaus">GitHub</a> | <a href="https://www.linkedin.com/in/carloseduardocaus/">LinkedIn</a>
     </td>
-    <td align="center">
+    <td align="center" width="25%">
       <img src="https://github.com/cfrozoni.png" width="100"><br>
       <b>Carolina Frozoni</b><br>
       <a href="https://github.com/cfrozoni">GitHub</a> | <a href="https://www.linkedin.com/in/carolina-frozoni-18512550/">LinkedIn</a>
     </td>
-    <td align="center">
+    <td align="center" width="25%">
       <img src="https://github.com/evertoncorreiati.png" width="100"><br>
       <b>Everton Correia</b><br>
       <a href="https://github.com/evertoncorreiati">GitHub</a> | <a href="https://www.linkedin.com/in/everton-correia">LinkedIn</a>
     </td>
-    <td align="center">
+    <td align="center" width="25%">
       <img src="https://github.com/betatunes2610.png" width="100"><br>
       <b>Roberta Tunes Rocha</b><br>
-      <a href="https://github.com/betatunes2610">GitHub</a> | <a
+      <a href="https://github.com/betatunes2610">GitHub</a> | <a href="https://www.linkedin.com/in/roberta-tunes-rocha/">LinkedIn</a>
+    </td>
+  </tr>
+</table>
 
+---
 
 Projeto Final desenvolvido no Bootcamp Martech & IA | NEOOH (SoulCode Academy), dezembro de 2026.
