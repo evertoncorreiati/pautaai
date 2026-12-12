@@ -46,8 +46,6 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 - [Relatório de Desenvolvimento do PautaAI (PDF)](docs/documento_do_projeto/Pauta_AI_Documento_do_Projeto.pdf)
 
-<img width="400" alt="documento_capa" src="https://github.com/user-attachments/assets/89729075-232c-41c3-abf0-a27ade7af3bc" />
-
 ## Stack
 
 - **n8n** para orquestrar os agentes (Gmail Trigger ou Form Trigger, AI Agent, Vector Store, Google Sheets)
