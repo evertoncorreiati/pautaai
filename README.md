@@ -44,8 +44,9 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 ## Documento do Projeto
 
-- [Documento do Projeto (PDF)](docs/documento_do_projeto/Pauta_AI_Documento_do_Projeto.pdf)
+- [Relatório de Desenvolvimento do PautaAI (PDF)](docs/documento_do_projeto/Pauta_AI_Documento_do_Projeto.pdf)
 
+<img width="400" alt="documento_capa" src="https://github.com/user-attachments/assets/89729075-232c-41c3-abf0-a27ade7af3bc" />
 
 ## Stack
 
