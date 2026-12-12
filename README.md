@@ -42,11 +42,13 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
   <img src="docs/canvas/fluxo-n8n.png" width="100%" alt="Workflow do PautaAI no n8n">
 </a>
 
-45  ## Canvas
-46
-47  - [Canvas do Problema (PDF)](docs/canvas/PautaAI_Canvas_do_Problema.pdf)
-48
-49  <img width="2808" height="1985" alt="PautaAI_Canvas_do_Problema" src="https://github.com/user-attachments/..." />
+## Canvas
+
+<a href="docs/canvas/PautaAI_Canvas_do_Problema.pdf">
+  <img src="docs/canvas/PautaAI_Canvas_do_Problema.png" width="100%" alt="Canvas do Problema do PautaAI">
+</a>
+
+<sub>Clique na imagem para abrir a versão em PDF.</sub>
 
 ## Documento do Projeto
 
