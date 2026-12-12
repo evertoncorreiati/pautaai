@@ -107,6 +107,37 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 - [ ] Demo gravada (14/12)
 - [ ] Apresentação final (16/12)
 
+
+## 👥 Equipe - Grupo 5
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/USUARIO.png" width="100" style="border-radius:50%"><br>
+      <b>Carlos Eduardo Caus</b><br>
+      <a href="https://github.com/USUARIO">GitHub</a> | <a href="https://www.linkedin.com/in/USUARIO">LinkedIn</a>
+    </td>
+    <td align="center">
+      <img src="https://github.com/USUARIO.png" width="100"><br>
+      <b>Carolina Frozoni</b><br>
+      <a href="https://github.com/USUARIO">GitHub</a> | <a href="https://www.linkedin.com/in/USUARIO">LinkedIn</a>
+    </td>
+    <td align="center">
+      <img src="https://github.com/evertoncorreiati.png" width="100"><br>
+      <b>Everton Correia</b><br>
+      <a href="https://github.com/evertoncorreiati">GitHub</a> | <a href="https://www.linkedin.com/in/everton-correia">LinkedIn</a>
+    </td>
+    <td align="center">
+      <img src="https://github.com/USUARIO.png" width="100"><br>
+      <b>Roberta Tunes Rocha</b><br>
+      <a href="https://github.com/USUARIO">GitHub</a> | <a href="https://www.linkedin.com/in/USUARIO">LinkedIn</a>
+    </td>
+  </tr>
+</table>
+
+
+
+
 ## Equipe
 
 - Carlos Eduardo Caus
