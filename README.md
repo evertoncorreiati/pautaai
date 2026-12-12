@@ -38,7 +38,7 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 **Workflow implementado no n8n** (clique na imagem para ampliar)
 
-<a href="docs/canvas/fluxo-n8n.png">
+<a href="docs/canvas/fluxo-n8n.png?raw=true">
   <img src="docs/canvas/fluxo-n8n.png" width="100%" alt="Workflow do PautaAI no n8n">
 </a>
 
