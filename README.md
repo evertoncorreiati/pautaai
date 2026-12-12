@@ -108,7 +108,7 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 - [ ] Apresentação final (16/12)
 
 
-## Equipe - Grupo 5
+## Equipe - Grupo 5 - Tema 5: Redação assistida de notas de mercado
 
 <table>
   <tr>
