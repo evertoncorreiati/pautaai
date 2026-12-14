@@ -111,8 +111,8 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 - [x] MVP ponta a ponta: workflow do n8n, manual de redação e releases fictícios (09/12)
 - [x] Tabela de testes (10/12)
 - [x] Versão final congelada (11/12)
-- [ ] Documento do projeto e slides (14/12)
-- [ ] Demo gravada (14/12)
+- [x] Documento do projeto e slides (14/12)
+- [x] Demo gravada (14/12)
 - [ ] Apresentação final (16/12)
 
 
