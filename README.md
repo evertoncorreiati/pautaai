@@ -5,7 +5,7 @@
 Projeto Final do curso **Martech e IA** (SoulCode) · Atividade Formativa Final: Agente de IA para Marketing
 **Grupo 5:** Carlos Eduardo, Carolina Frozoni, Everton Correia, Roberta Tunes · **Tema 5:** Redação assistida de notas de mercado.
 
-Segue o link da apresentação do nosso trabalho. A demo está na página 8
+Segue o link da apresentação do nosso trabalho. A demo está na página 8 = www.
 
 > Empresa e dados simulados para fins acadêmicos.
 
