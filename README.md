@@ -2,16 +2,6 @@
 
 **Redação assistida de notas de mercado com multiagentes e RAG**
 
-Projeto Final do curso **Martech e IA** (SoulCode) · Atividade Formativa Final: Agente de IA para Marketing
-**Grupo 5:** Carlos Eduardo, Carolina Frozoni, Everton Correia, Roberta Tunes · **Tema 5:** Redação assistida de notas de mercado.
-
-Segue o link da apresentação do nosso trabalho. A demo está na página 8 = www.
-
-
-# PautaAI
-
-**Redação assistida de notas de mercado com multiagentes e RAG**
-
 Projeto Final do curso **Martech & IA** (SoulCode) · Atividade Formativa Final: Agente de IA para Marketing · **Grupo 5:** Carlos Eduardo, Carolina Frozoni, Everton Correia, Roberta Tunes · **Tema 5:** Redação assistida de notas de mercado.
 
 📊 [Apresentação do projeto](COLE_AQUI_O_LINK_DOS_SLIDES) (a demo está na página 8)
@@ -19,18 +9,6 @@ Projeto Final do curso **Martech & IA** (SoulCode) · Atividade Formativa Final:
 ## Documento do Projeto
 
 [Relatório de Desenvolvimento do PautaAI (PDF)](docs/NOME_DO_ARQUIVO.pdf): problema e objetivos, planejamento, desenvolvimento do workflow, testes, métricas e segurança editorial.
-
-
-
-
-
-
-
-
-
-
-
-
 
 > Empresa e dados simulados para fins acadêmicos.
 
