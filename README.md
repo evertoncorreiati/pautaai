@@ -8,7 +8,7 @@ Projeto Final do curso **Martech & IA** (SoulCode) · Atividade Formativa Final:
 
 ## Documento do Projeto
 
-[Relatório de Desenvolvimento do PautaAI (PDF)](docs/NOME_DO_ARQUIVO.pdf): problema e objetivos, planejamento, desenvolvimento do workflow, testes, métricas e segurança editorial.
+[Relatório de Desenvolvimento do PautaAI (PDF)](docs/documento_do_projeto/Pauta_AI_Documento_do_Projeto.pdf): problema e objetivos, planejamento, desenvolvimento do workflow, testes, métricas e segurança editorial.
 
 > Empresa e dados simulados para fins acadêmicos.
 
