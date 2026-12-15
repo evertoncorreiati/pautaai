@@ -6,7 +6,7 @@ Projeto Final do curso **Martech & IA** (SoulCode) · Atividade Formativa Final:
 
 ## Slides e Demo
 
-Apresentação do projeto (a demo está na página 8): www.
+www. Apresentação do projeto (a demo está na página 8).
 
 ## Documento do Projeto
 
