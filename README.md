@@ -53,10 +53,6 @@ Tudo é gravado no **Google Sheets** com status **"aguardando editor"**. Nada é
 
 <sub>Clique na imagem para abrir a versão em PDF.</sub>
 
-## Documento do Projeto
-
-- [Relatório de Desenvolvimento do PautaAI (PDF)](docs/documento_do_projeto/Pauta_AI_Documento_do_Projeto.pdf): problema e objetivos, planejamento, desenvolvimento do workflow, testes, métricas e segurança editorial.
-
 ## Stack
 
 - **n8n** para orquestrar os agentes (Gmail Trigger ou Form Trigger, AI Agent, Vector Store, Google Sheets)
