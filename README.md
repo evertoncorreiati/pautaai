@@ -112,7 +112,7 @@ notebooks/       Notebooks do Google Colab (testes e métricas)
 - [x] Versão final congelada (11/12)
 - [x] Documento do projeto e slides (14/12)
 - [x] Demo gravada (14/12)
-- [ ] Apresentação final (16/12)
+- [x] Apresentação final (16/12)
 
 
 ## Quem fez o PautaAI
