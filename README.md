@@ -6,7 +6,7 @@ Projeto Final do curso **Martech & IA** (SoulCode) · Atividade Formativa Final:
 
 ## Slides e Demo
 
-https://inner-plum-gnu-97.hostingersite.com/#slide-1 Apresentação do projeto (a demo está na página 8).
+https://inner-plum-gnu-97.hostingersite.com/#slide-1: Apresentação do projeto (a demo está na página 8).
 
 ## Documento do Projeto
 
